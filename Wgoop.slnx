@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/Host/">
+    <Project Path="Wgoop.App/Wgoop.App.csproj" />
+  </Folder>
+  <Folder Name="/Modules/" />
+  <Folder Name="/Modules/Clipboard/">
+    <Project Path="Wgoop.Clipboard.Core/Wgoop.Clipboard.Core.csproj" />
+    <Project Path="Wgoop.Clipboard.Infrastructure/Wgoop.Clipboard.Infrastructure.csproj" />
+    <Project Path="Wgoop.Clipboard.UI/Wgoop.Clipboard.UI.csproj" />
+  </Folder>
+  <Folder Name="/Shared/">
+    <Project Path="Wgoop.Core/Wgoop.Core.csproj" />
+    <Project Path="Wgoop.Infrastructure/Wgoop.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Wgoop.Clipboard.Core.Tests/Wgoop.Clipboard.Core.Tests.csproj" />
+  </Folder>
+</Solution>
